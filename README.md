@@ -26,16 +26,17 @@ A full-stack MERN application that connects with Airtable to create dynamic form
 ## Project Structure
 
 ```
-bustbrain/
-├── client/                 # React frontend
+formix/
+├── client/                 # React frontend (Vercel)
 │   ├── src/
 │   │   ├── components/     # Reusable components
 │   │   ├── pages/          # Page components
 │   │   ├── api.js          # Axios configuration
 │   │   ├── AuthContext.jsx # Auth state management
+│   │   ├── ThemeContext.jsx # Dark/Light theme toggle
 │   │   └── formUtils.js    # Conditional logic functions
 │   └── ...
-├── server/                 # Express backend
+├── server/                 # Express backend (Render)
 │   ├── src/
 │   │   ├── config/         # Database and env config
 │   │   ├── middleware/     # Auth middleware
@@ -350,11 +351,11 @@ After deploying, update your Airtable OAuth app:
 
 ### Post-Deployment Checklist
 
-- [ ] Backend health check: Visit `https://your-backend-url.onrender.com/health`
-- [ ] Frontend loads correctly
-- [ ] Airtable OAuth login works
-- [ ] Can create and submit forms
-- [ ] Responses are saved to Airtable
+- [x] Backend health check: Visit `https://formix-api.onrender.com/health`
+- [x] Frontend loads correctly
+- [x] Airtable OAuth login works
+- [x] Can create and submit forms
+- [x] Responses are saved to Airtable
 
 ### Troubleshooting
 
@@ -369,25 +370,7 @@ After deploying, update your Airtable OAuth app:
 **CORS errors?**
 - Ensure CLIENT_URL environment variable matches your Vercel URL exactly
 
----
-
-### Backend (Render/Railway)
-
-1. Connect your GitHub repo
-2. Set build command: `npm install`
-3. Set start command: `npm start`
-4. Add environment variables
-5. Update `AIRTABLE_REDIRECT_URI` to production URL
-
-### Frontend (Vercel/Netlify)
-
-1. Connect your GitHub repo
-2. Set root directory: `client`
-3. Set build command: `npm run build`
-4. Set publish directory: `dist`
-5. Add `VITE_API_URL` environment variable
-
-## Running the Project
+## Running Locally
 
 Development:
 
@@ -399,16 +382,9 @@ cd server && npm run dev
 cd client && npm run dev
 ```
 
-Production:
-
-```bash
-# Backend
-cd server && npm start
-
-# Frontend
-cd client && npm run build
-# Serve dist folder
-```
+The app runs at:
+- Frontend: http://localhost:5173
+- Backend: http://localhost:5001
 
 ## License
 
