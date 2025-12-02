@@ -7,6 +7,10 @@ A full-stack MERN application that connects with Airtable to create dynamic form
 - **Frontend**: [https://formix-client.vercel.app](https://formix-client.vercel.app)
 - **Backend**: [https://formix-api.onrender.com](https://formix-api.onrender.com)
 
+## About This Project
+
+Formix lets you build custom forms using your Airtable data. You log in with your Airtable account, pick a base and table, then choose which fields to turn into form questions. You can add rules to show or hide questions based on previous answers. When someone fills out your form, their response gets saved to both your Airtable table and our database. The app has a clean dark/light theme and works on all devices.
+
 ## Features
 
 - Airtable OAuth authentication
